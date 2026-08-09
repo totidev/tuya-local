@@ -3,6 +3,9 @@ products:
   - id: l9gslsbbrd50r79y
     manufacturer: Beokeo
     model: S20Pro
+  - id: nbkqubgxxmanacsv
+    manufacturer: FeelNeedy
+    model: FN-4073B
 entities:
   - entity: button
     name: Clean
@@ -76,6 +79,7 @@ entities:
       - id: 105
         type: integer
         name: sensor
+        optional: true
         unit: times
   - entity: sensor
     name: Last use duration
@@ -86,6 +90,7 @@ entities:
       - id: 106
         type: integer
         name: sensor
+        optional: true
         unit: s
         class: measurement
   - entity: sensor
